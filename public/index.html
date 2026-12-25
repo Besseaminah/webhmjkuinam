@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HMJK UIN Alauddin</title>
+<meta name="description" content="Web resmi Himpunan Mahasiswa Jurusan Kedokteran FKIK UIN Alauddin Makassar: pengurus, departemen, program kerja, agenda, dan dokumentasi kegiatan.">
+<meta name="theme-color" content="#0A2E1B">
+<link rel="icon" type="image/png" href="ikon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<div id="pita" hidden></div>
+<header><div class="wrap">
+<a class="merek" href="#beranda"><span class="cap" id="cap"><img src="logo.png" alt="Logo HMJK"></span><span><b>HMJK</b><small>UIN Alauddin Makassar</small></span></a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#pengumuman">Pengumuman</a><a href="#inti">Inti</a><a href="#departemen">Departemen</a><a href="#pengurus">Pengurus</a><a href="#proker">Program Kerja</a><a href="#agenda">Agenda</a><a href="#dokumentasi">Dokumentasi</a><a href="#aspirasi">Aspirasi</a><a class="b" href="#kerja">Ruang Kerja</a></nav>
+</div><div id="arsip" hidden></div></header>
+<main id="app"><section class="hero"><div class="wrap"><h1>Himpunan Mahasiswa Jurusan Kedokteran</h1><p>Fakultas Kedokteran dan Ilmu Kesehatan, UIN Alauddin Makassar</p></div></section></main>
+<footer id="kaki"></footer>
+<dialog id="dlg" aria-labelledby="dj"></dialog>
+<div id="toast" role="status"></div>
+<noscript><p style="padding:20px">Web ini membutuhkan JavaScript untuk menampilkan agenda dan program kerja.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

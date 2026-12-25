@@ -1,0 +1,1 @@
+{"name":"hmjk-web","private":true,"type":"module","scripts":{"test":"node --test uji/server.test.mjs"},"dependencies":{"@netlify/blobs":"^11.1.15"}}
